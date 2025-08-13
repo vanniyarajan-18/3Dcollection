@@ -1,0 +1,106 @@
+.libertinus-mono-regular {
+  font-family: "Libertinus Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* :root{
+  color-scheme: light dark;
+}
+body{
+  background-color: light-dark(white,black);
+} */
+
+.ftsp span:hover {
+  color: white;
+  transition: all 0.5s;
+}
+
+.box1:hover {
+  box-shadow: 4px 0px 20px rgb(236, 95, 255) ;
+  transform: translateX(10px);
+  transition: all 0.5s;
+}
+
+.box1:hover i {
+  color: black !important;
+  transition: all 0.5s;
+  background:linear-gradient(to left , rgb(255, 0, 255),rgb(140, 0, 255));
+}
+
+.box1 i {
+  background:linear-gradient(to left,rgb(140, 0, 255) , rgb(255, 0, 255));
+}
+
+.follow i:hover {
+  background-color: rgb(148, 55, 234);
+  transform: translateY(3px);
+  transition: all 0.5s;
+  color: black !important;
+}
+
+.abouticon div:hover i {
+  transition: all 0.5s;
+  /* transform: translateX(6px); */
+  margin: 4%;
+  background:linear-gradient(to left , rgb(255, 0, 255),rgb(140, 0, 255));
+  color: rgb(0, 0, 0) !important;
+}
+
+.navbar-nav a:hover {
+  color: rgba(255, 255, 255, 0.914);
+  /* border-bottom: 2px solid rgb(255, 0, 255);  */
+}
+
+.navbar-nav a {
+  position: relative;
+  color: gray;
+  margin: 2px;
+}
+
+.navbar-nav a::before {
+  position: absolute;
+  content: "";
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  margin-left: 5%;
+  transition: all 0.5s;
+  border-bottom: 3px solid rgb(255, 0, 255);
+}
+
+.navbar-nav a:hover::before {
+  width: 100%;
+}
+
+.btn1:hover {
+  background:linear-gradient(to left , rgb(255, 0, 255),rgb(140, 0, 255));
+    color: rgb(0, 0, 0) !important;
+  transition: all 0.5s;
+}
+.btn1 {
+ background:linear-gradient(to left,rgb(140, 0, 255) , rgb(255, 0, 255));
+    color: rgb(255, 255, 255) !important;
+  transition: all 0.5s;
+}
+
+.btn3:hover {
+ background:linear-gradient(to left , rgb(255, 0, 255),rgb(140, 0, 255));
+  color: rgb(0, 0, 0) !important;
+  transition: all 0.5s;
+}
+.btn3{
+ background:linear-gradient(to left,rgb(140, 0, 255) , rgb(255, 0, 255));
+ color: white;
+}
+
+.error{
+  font-size: small !important;
+  text-transform: capitalize;
+  color: red !important;
+  padding: 2px;
+}
+
+.notifi{
+    background:linear-gradient(to top ,rgba(0, 0, 0, 0.807) ,rgba(100, 100, 100, 0.59));
+}
